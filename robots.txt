@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /terminal/
+Disallow: /user/
+Disallow: /signals-debug/
+Sitemap: https://www.igrowlearningsociety.in/sitemap.xml
